@@ -1,924 +1,1125 @@
-body {
-  margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-  background-color: #fff0f5;
-  color: #333;
+body { /* Estilos generales del cuerpo de la página */
+  margin: 0; /* Elimina los márgenes por defecto del navegador */
+  font-family: 'Segoe UI', sans-serif; /* Define la fuente principal de texto */
+  background-color: #fff0f5; /* Color de fondo rosado claro */
+  color: #333; /* Color del texto en gris oscuro */
 }
  
-.barra-navegacion {
+.barra-navegacion { /* Contenedor de la barra superior de navegación */
+  display: flex; /* Usa flexbox para organizar los elementos en fila */
+  justify-content: space-between; /* Distribuye los elementos a los extremos (izquierda y derecha) */
+  align-items: center; /* Centra verticalmente los elementos dentro de la barra */
+  background-color: #ff69b4; /* Color de fondo rosado fuerte */
+  padding: 1rem 2rem; /* Espaciado interno: 1rem arriba/abajo y 2rem izquierda/derecha */
+  color: white; /* Color de texto blanco */
+}
+ 
+.logo { /* Estilo para el logotipo */
+  font-size: 1.5rem; /* Tamaño de fuente grande */
+  font-weight: bold; /* Texto en negrita */
+}
+ 
+.enlaces-navegacion { /* Lista de enlaces del menú */
+  list-style: none; /* Quita las viñetas de la lista */
+  display: flex; /* Organiza los enlaces en fila */
+  gap: 1.5rem; /* Espaciado entre cada enlace */
+}
+ 
+.enlaces-navegacion a { /* Estilo de los enlaces dentro de la navegación */
+  color: white; /* Texto blanco */
+  text-decoration: none; /* Elimina el subrayado de los enlaces */
+  font-weight: 500; /* Peso medio de la fuente */
+}
+ 
+.boton { /* Estilo general de los botones */
+  background-color: white; /* Fondo blanco */
+  color: #ff69b4; /* Texto rosado */
+  padding: 0.5rem 1rem; /* Espaciado interno: 0.5rem arriba/abajo y 1rem izquierda/derecha */
+  border-radius: 20px; /* Bordes redondeados */
+  text-decoration: none; /* Elimina subrayado si es un enlace */
+  font-weight: bold; /* Texto en negrita */
+}
+ 
+.seccion-portada { /* Contenedor de la sección de portada */
+  display: flex; /* Usa flexbox para organizar elementos */
+  justify-content: space-between; /* Distribuye los elementos a los extremos */
+  padding: 2rem; /* Espaciado interno de 2rem */
+  flex-wrap: wrap; /* Permite que los elementos bajen a otra línea si no caben */
+}
+ 
+.mensaje-promocional { /* Contenedor del texto promocional */
+  max-width: 600px; /* Limita el ancho máximo a 600px */
+
+}
+ 
+.mensaje-promocional h1 { /* Título principal dentro del mensaje promocional */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+}
+ 
+.mensaje-promocional h2 { /* Subtítulo dentro del mensaje promocional */
+  font-size: 1.5rem; /* Tamaño medio */
+  margin-top: 0.5rem; /* Espaciado superior */
+}
+ 
+.mensaje-promocional p { /* Párrafos dentro del mensaje promocional */
+  margin-top: 1rem; /* Espaciado superior */
+  line-height: 1.6; /* Altura de línea para mejorar la legibilidad */
+}
+ 
+.botones-portada { /* Contenedor de botones en la portada */
+  margin-top: 1.5rem; /* Espaciado superior */
+  display: flex; /* Flexbox para organizar los botones */
+  gap: 1rem; /* Espaciado entre botones */
+}
+ 
+.datos-experiencia { /* Contenedor de datos de experiencia */
+  margin-top: 2rem; /* Espaciado superior */
+  display: flex; /* Flexbox */
+  flex-direction: column; /* Organiza los elementos en columna */
+  gap: 0.5rem; /* Espaciado entre elementos */
+  font-weight: bold; /* Texto en negrita */
+}
+ 
+.imagen-pastel { /* Contenedor de la imagen del pastel */
+  position: relative; /* Permite posicionar elementos internos de forma absoluta */
+  text-align: center; /* Centra el contenido horizontalmente */
+}
+ 
+.imagen-pastel img { /* Imagen del pastel */
+  max-width: 300px; /* Limita el ancho máximo a 300px */
+  border-radius: 10px; /* Bordes redondeados */
+}
+ 
+.sello-calidad { /* Etiqueta de calidad sobre la imagen */
+  position: absolute; /* Posiciona el elemento sobre la imagen */
+  top: -10px; /* Ajusta la posición vertical hacia arriba */
+  left: 10px; /* Ajusta la posición horizontal hacia la izquierda */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+  padding: 0.3rem 0.8rem; /* Espaciado interno */
+  border-radius: 20px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+}
+
+ 
+.barra-clientes { /* Barra que muestra información de clientes */
+  margin-top: 1rem; /* Espaciado superior de 1rem */
+  background-color: #ff1493; /* Fondo rosado intenso */
+  color: white; /* Texto blanco */
+  padding: 0.5rem; /* Espaciado interno */
+  border-radius: 20px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+}
+
+.seccion-productos { /* Contenedor principal de la sección de productos */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff; /* Fondo blanco */
+  text-align: center; /* Centra el contenido */
+}
+ 
+.titulo-productos { /* Título de la sección de productos */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.descripcion-productos { /* Texto descriptivo de la sección de productos */
+  font-size: 1rem; /* Tamaño normal */
+  margin-bottom: 1.5rem; /* Espaciado inferior */
+}
+ 
+.filtros-productos { /* Contenedor de los filtros de productos */
+  display: flex; /* Flexbox para organizar filtros */
+  justify-content: center; /* Centrado horizontal */
+  flex-wrap: wrap; /* Permite que los filtros bajen a otra línea */
+  gap: 1rem; /* Espaciado entre filtros */
+  margin-bottom: 2rem; /* Espaciado inferior */
+}
+ 
+.boton-filtro { /* Botones de filtro */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  border: none; /* Sin borde */
+  padding: 0.5rem 1rem; /* Espaciado interno */
+  border-radius: 20px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  cursor: pointer; /* Cursor tipo mano */
+}
+ 
+.boton-filtro.activo { /* Botón de filtro activo */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+}
+ 
+.lista-productos { /* Contenedor de la lista de productos */
+  display: flex; /* Flexbox */
+  justify-content: center; /* Centrado horizontal */
+  flex-wrap: wrap; /* Permite varias filas */
+  gap: 2rem; /* Espaciado entre tarjetas */
+}
+ 
+.tarjeta-producto { /* Tarjeta individual de producto */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 1rem; /* Espaciado interno */
+  width: 250px; /* Ancho fijo */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Sombra ligera */
+}
+ 
+.tarjeta-producto h3 { /* Título dentro de la tarjeta de producto */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.precio-producto { /* Estilo para el precio del producto */
+  display: block; /* Se muestra como bloque */
+  margin: 1rem 0; /* Espaciado vertical */
+  font-weight: bold; /* Texto en negrita */
+  color: #333; /* Color gris oscuro */
+}
+
+.seccion-productos-destacados { /* Contenedor de productos destacados */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff; /* Fondo blanco */
+  text-align: center; /* Centrado */
+}
+ 
+.categoria-producto { /* Texto de categoría del producto */
+  font-style: italic; /* Texto en cursiva */
+  color: #777; /* Color gris medio */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.seccion-presupuesto { /* Contenedor de la sección de presupuesto */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  text-align: center; /* Centrado */
+  margin-top: 2rem; /* Espaciado superior */
+  border-radius: 10px; /* Bordes redondeados */
+}
+ 
+.seccion-presupuesto h2 { /* Título de la sección de presupuesto */
+  font-size: 1.8rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.seccion-presupuesto p { /* Texto descriptivo de la sección de presupuesto */
+  font-size: 1rem; /* Tamaño normal */
+  margin-bottom: 1.5rem; /* Espaciado inferior */
+}
+ 
+.boton.presupuesto { /* Botón para solicitar presupuesto */
+  background-color: #ff1493; /* Fondo rosado intenso */
+  color: white; /* Texto blanco */
+  padding: 0.7rem 1.5rem; /* Espaciado interno */
+  border-radius: 25px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  font-size: 1rem; /* Tamaño normal */
+  border: none; /* Sin borde */
+  cursor: pointer; /* Cursor tipo mano */
+}
+
+.seccion-nosotros { /* Contenedor de la sección "Nosotros" */
+  padding: 2rem; /* Espaciado interno de 2rem */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  text-align: center; /* Centra el contenido */
+}
+ 
+.titulo-nosotros { /* Título principal de la sección "Nosotros" */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.subtitulo-nosotros { /* Subtítulo de la sección "Nosotros" */
+  font-size: 1.5rem; /* Tamaño medio */
+  color: #ff69b4; /* Color rosado fuerte */
+  margin-bottom: 1rem; /* Espaciado inferior */
+}
+ 
+.texto-historia { /* Texto descriptivo de la historia del negocio */
+  font-size: 1rem; /* Tamaño normal */
+  max-width: 700px; /* Limita el ancho máximo a 700px */
+  margin: 0 auto 2rem auto; /* Centra el texto y agrega margen inferior */
+  line-height: 1.6; /* Altura de línea para mejor legibilidad */
+}
+ 
+.valores-nosotros { /* Contenedor de los valores en la sección "Nosotros" */
+  display: flex; /* Flexbox para organizar elementos */
+  flex-wrap: wrap; /* Permite que los elementos bajen a otra línea */
+  justify-content: center; /* Centra horizontalmente */
+  gap: 2rem; /* Espaciado entre elementos */
+}
+ 
+.valor { /* Tarjeta individual de un valor */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 1rem; /* Espaciado interno */
+  width: 250px; /* Ancho fijo */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra ligera */
+}
+ 
+.valor h4 { /* Título dentro de la tarjeta de valor */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.valor p { /* Texto descriptivo dentro de la tarjeta de valor */
+  font-size: 0.95rem; /* Tamaño ligeramente menor */
+  color: #333; /* Color gris oscuro */
+}
+
+.seccion-valores { /* Contenedor de la sección "Valores" */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff; /* Fondo blanco */
+  text-align: center; /* Centra el contenido */
+}
+ 
+.titulo-valores { /* Título principal de la sección "Valores" */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 1rem; /* Espaciado inferior */
+}
+ 
+.lista-valores { /* Contenedor de la lista de valores */
+  display: flex; /* Flexbox */
+  flex-wrap: wrap; /* Permite varias filas */
+  justify-content: center; /* Centrado horizontal */
+  gap: 2rem; /* Espaciado entre elementos */
+}
+ 
+.valor { /* Tarjeta individual de un valor (reutilizada) */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 1rem; /* Espaciado interno */
+  width: 250px; /* Ancho fijo */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra ligera */
+}
+ 
+.valor h4 { /* Título dentro de la tarjeta de valor */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.valor p { /* Texto descriptivo dentro de la tarjeta de valor */
+  font-size: 0.95rem; /* Tamaño ligeramente menor */
+  color: #333; /* Color gris oscuro */
+}
+ 
+.seccion-contacto { /* Contenedor de la sección "Contacto" */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  text-align: center; /* Centra el contenido */
+  margin-top: 2rem; /* Espaciado superior */
   display: flex;
-  justify-content: space-between;
+  justify-content: center;
   align-items: center;
-  background-color: #ff69b4;
-  padding: 1rem 2rem;
-  color: white;
-}
- 
-.logo {
-  font-size: 1.5rem;
-  font-weight: bold;
-}
- 
-.enlaces-navegacion {
-  list-style: none;
-  display: flex;
-  gap: 1.5rem;
-}
- 
-.enlaces-navegacion a {
-  color: white;
-  text-decoration: none;
-  font-weight: 500;
-}
- 
-.boton {
-  background-color: white;
-  color: #ff69b4;
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
-  text-decoration: none;
-  font-weight: bold;
-}
- 
-.boton.hacer-pedido {
-  background-color: #ff1493;
-  color: white;
-}
- 
-.seccion-portada {
-  display: flex;
-  justify-content: space-between;
-  padding: 2rem;
-  flex-wrap: wrap;
-}
- 
-.mensaje-promocional {
-  max-width: 600px;
-}
- 
-.mensaje-promocional h1 {
-  font-size: 2rem;
-  color: #ff1493;
-}
- 
-.mensaje-promocional h2 {
-  font-size: 1.5rem;
-  margin-top: 0.5rem;
-}
- 
-.mensaje-promocional p {
-  margin-top: 1rem;
-  line-height: 1.6;
-}
- 
-.botones-portada {
-  margin-top: 1.5rem;
-  display: flex;
-  gap: 1rem;
-}
- 
-.datos-experiencia {
-  margin-top: 2rem;
-  display: flex;
   flex-direction: column;
-  gap: 0.5rem;
-  font-weight: bold;
 }
  
-.imagen-pastel {
-  position: relative;
-  text-align: center;
+.titulo-contacto { /* Título principal de la sección "Contacto" */
+  font-size: 1.8rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
 }
  
-.imagen-pastel img {
-  max-width: 300px;
-  border-radius: 10px;
+.mensaje-contacto { /* Texto descriptivo de la sección "Contacto" */
+  font-size: 1rem; /* Tamaño normal */
+  margin-bottom: 1.5rem; /* Espaciado inferior */
 }
  
-.sello-calidad {
-  position: absolute;
-  top: -10px;
-  left: 10px;
-  background-color: #ff69b4;
-  color: white;
-  padding: 0.3rem 0.8rem;
-  border-radius: 20px;
-  font-weight: bold;
-}
- 
-.barra-clientes {
-  margin-top: 1rem;
-  background-color: #ff1493;
-  color: white;
-  padding: 0.5rem;
-  border-radius: 20px;
-  font-weight: bold;
-}
-.seccion-productos {
-  padding: 2rem;
-  background-color: #fff;
-  text-align: center;
-}
- 
-.titulo-productos {
-  font-size: 2rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.descripcion-productos {
-  font-size: 1rem;
-  margin-bottom: 1.5rem;
-}
- 
-.filtros-productos {
-  display: flex;
+.informacion-contacto p { /* Párrafos dentro de la información de contacto */
+  font-size: 1rem; /* Tamaño normal */
+  margin: 0.5rem 0; /* Espaciado vertical */
+  color: #333; /* Color gris oscuro */
   justify-content: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 2rem;
+  align-items: center;
+}
+
+.seccion-contacto-completa { /* Contenedor completo de la sección de contacto */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff; /* Fondo blanco */
 }
  
-.boton-filtro {
-  background-color: #ffe4f1;
-  border: none;
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
-  font-weight: bold;
-  cursor: pointer;
+.contenedor-contacto { /* Contenedor de los bloques de contacto */
+  display: flex; /* Flexbox */
+  flex-wrap: wrap; /* Permite varias filas */
+  gap: 2rem; /* Espaciado entre elementos */
+  justify-content: center; /* Centrado horizontal */
 }
  
-.boton-filtro.activo {
-  background-color: #ff69b4;
-  color: white;
-}
- 
-.lista-productos {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 2rem;
-}
- 
-.tarjeta-producto {
-  background-color: #fff0f5;
-  border-radius: 10px;
-  padding: 1rem;
-  width: 250px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
-}
- 
-.tarjeta-producto h3 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.precio-producto {
-  display: block;
-  margin: 1rem 0;
-  font-weight: bold;
-  color: #333;
-}
-.seccion-productos-destacados {
-  padding: 2rem;
-  background-color: #fff;
-  text-align: center;
-}
- 
-.categoria-producto {
-  font-style: italic;
-  color: #777;
-  margin-bottom: 0.5rem;
-}
- 
-.seccion-presupuesto {
-  padding: 2rem;
-  background-color: #ffe4f1;
-  text-align: center;
-  margin-top: 2rem;
-  border-radius: 10px;
-}
- 
-.seccion-presupuesto h2 {
-  font-size: 1.8rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.seccion-presupuesto p {
-  font-size: 1rem;
-  margin-bottom: 1.5rem;
-}
- 
-.boton.presupuesto {
-  background-color: #ff1493;
-  color: white;
-  padding: 0.7rem 1.5rem;
-  border-radius: 25px;
-  font-weight: bold;
-  font-size: 1rem;
-  border: none;
-  cursor: pointer;
-}
-.seccion-nosotros {
-  padding: 2rem;
-  background-color: #fff0f5;
-  text-align: center;
-}
- 
-.titulo-nosotros {
-  font-size: 2rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.subtitulo-nosotros {
-  font-size: 1.5rem;
-  color: #ff69b4;
-  margin-bottom: 1rem;
-}
- 
-.texto-historia {
-  font-size: 1rem;
-  max-width: 700px;
-  margin: 0 auto 2rem auto;
-  line-height: 1.6;
-}
- 
-.valores-nosotros {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-}
- 
-.valor {
-  background-color: #ffe4f1;
-  border-radius: 10px;
-  padding: 1rem;
-  width: 250px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.05);
-}
- 
-.valor h4 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.valor p {
-  font-size: 0.95rem;
-  color: #333;
-}
-.seccion-valores {
-  padding: 2rem;
-  background-color: #fff;
-  text-align: center;
-}
- 
-.titulo-valores {
-  font-size: 2rem;
-  color: #ff1493;
-  margin-bottom: 1rem;
-}
- 
-.lista-valores {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-}
- 
-.valor {
-  background-color: #ffe4f1;
-  border-radius: 10px;
-  padding: 1rem;
-  width: 250px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.05);
-}
- 
-.valor h4 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.valor p {
-  font-size: 0.95rem;
-  color: #333;
-}
- 
-.seccion-contacto {
-  padding: 2rem;
-  background-color: #fff0f5;
-  text-align: center;
-  margin-top: 2rem;
-}
- 
-.titulo-contacto {
-  font-size: 1.8rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.mensaje-contacto {
-  font-size: 1rem;
-  margin-bottom: 1.5rem;
-}
- 
-.informacion-contacto p {
-  font-size: 1rem;
-  margin: 0.5rem 0;
-  color: #333;
-}
-.seccion-contacto-completa {
-  padding: 2rem;
-  background-color: #fff;
-}
- 
-.contenedor-contacto {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  justify-content: center;
-}
- 
-.informacion-contacto {
-  flex: 1;
-  min-width: 280px;
-  max-width: 400px;
-  background-color: #fff0f5;
-  padding: 1.5rem;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+.informacion-contacto { /* Bloque de información de contacto */
+  flex: 1; /* Ocupa espacio flexible */
+  min-width: 280px; /* Ancho mínimo */
+  max-width: 400px; /* Ancho máximo */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  padding: 1.5rem; /* Espaciado interno */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra ligera */
 }
  
 .informacion-contacto h2,
-.informacion-contacto h3 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
+.informacion-contacto h3 { /* Títulos dentro del bloque de contacto */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
 }
  
-.informacion-contacto p {
-  margin: 0.5rem 0;
-  font-size: 1rem;
-  color: #333;
+.informacion-contacto p { /* Párrafos dentro del bloque de contacto */
+  margin: 0.5rem 0; /* Espaciado vertical */
+  font-size: 1rem; /* Tamaño normal */
+  color: #333; /* Color gris oscuro */
+}
+
+ 
+.formulario-contacto { /* Contenedor del formulario de contacto */
+  flex: 1; /* Ocupa espacio flexible dentro del contenedor padre */
+  min-width: 280px; /* Ancho mínimo del formulario */
+  max-width: 400px; /* Ancho máximo del formulario */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  padding: 1.5rem; /* Espaciado interno */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra ligera alrededor */
 }
  
-.formulario-contacto {
-  flex: 1;
-  min-width: 280px;
-  max-width: 400px;
-  background-color: #ffe4f1;
-  padding: 1.5rem;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+.formulario-contacto h2 { /* Título dentro del formulario de contacto */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 1rem; /* Espaciado inferior */
 }
  
-.formulario-contacto h2 {
-  color: #ff1493;
-  margin-bottom: 1rem;
-}
- 
-.formulario-contacto form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+.formulario-contacto form { /* Contenedor del formulario */
+  display: flex; /* Usa flexbox */
+  flex-direction: column; /* Organiza los elementos en columna */
+  gap: 1rem; /* Espaciado entre los campos */
 }
  
 .formulario-contacto input,
-.formulario-contacto textarea {
-  padding: 0.7rem;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 1rem;
+.formulario-contacto textarea { /* Campos de entrada y área de texto */
+  padding: 0.7rem; /* Espaciado interno */
+  border: 1px solid #ccc; /* Borde gris claro */
+  border-radius: 8px; /* Bordes redondeados */
+  font-size: 1rem; /* Tamaño de fuente normal */
 }
  
-.boton.enviar-mensaje {
-  background-color: #ff1493;
-  color: white;
-  padding: 0.7rem;
-  border: none;
-  border-radius: 25px;
-  font-weight: bold;
-  cursor: pointer;
+.boton.enviar-mensaje { /* Botón para enviar mensaje */
+  background-color: #ff1493; /* Fondo rosado intenso */
+  color: white; /* Texto blanco */
+  padding: 0.7rem; /* Espaciado interno */
+  border: none; /* Sin borde */
+  border-radius: 25px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  cursor: pointer; /* Cursor tipo mano */
 }
-.seccion-pedido-rapido {
-  padding: 2rem;
-  background-color: #ffe4f1;
-  text-align: center;
-  border-radius: 10px;
-  margin-top: 2rem;
-}
- 
-.seccion-pedido-rapido h2 {
-  font-size: 1.8rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
+
+.seccion-pedido-rapido { /* Contenedor de la sección de pedido rápido */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  text-align: center; /* Centra el contenido */
+  border-radius: 10px; /* Bordes redondeados */
+  margin-top: 2rem; /* Espaciado superior */
 }
  
-.seccion-pedido-rapido p {
-  font-size: 1rem;
+.seccion-pedido-rapido h2 { /* Título de la sección pedido rápido */
+  font-size: 1.8rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.seccion-pedido-rapido p { /* Texto descriptivo de la sección */
+  font-size: 1rem; /* Tamaño normal */
+  margin-bottom: 1.5rem; /* Espaciado inferior */
+}
+ 
+.botones-pedido { /* Contenedor de botones de pedido */
+  display: flex; /* Flexbox */
+  justify-content: center; /* Centrado horizontal */
+  gap: 1rem; /* Espaciado entre botones */
+  flex-wrap: wrap; /* Permite varias filas si no caben */
+}
+ 
+.boton.llamada { /* Botón para llamada */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+}
+ 
+.boton.whatsapp { /* Botón para WhatsApp */
+  background-color: #25d366; /* Verde característico de WhatsApp */
+  color: white; /* Texto blanco */
+}
+ 
+.pie-pagina { /* Contenedor del pie de página */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  padding: 2rem; /* Espaciado interno */
+  text-align: center; /* Centra el contenido */
+  margin-top: 2rem; /* Espaciado superior */
+}
+ 
+.info-negocio h3 { /* Título dentro de la información del negocio */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.info-negocio p { /* Párrafos dentro de la información del negocio */
+  margin: 0.3rem 0; /* Espaciado vertical */
+  font-size: 0.95rem; /* Tamaño de fuente ligeramente menor */
+  color: #333; /* Color gris oscuro */
+}
+ 
+.copyright { /* Texto de derechos de autor */
+  margin-top: 1rem; /* Espaciado superior */
+  font-size: 0.85rem; /* Tamaño pequeño */
+  color: #777; /* Color gris medio */
+}
+
+body { /* Estilos generales del cuerpo de la página */
+  margin: 0; /* Elimina márgenes por defecto */
+  font-family: 'Segoe UI', sans-serif; /* Fuente principal */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  color: #333; /* Texto gris oscuro */
+}
+ 
+.barra-navegacion { /* Barra superior de navegación */
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Elementos a los extremos */
+  align-items: center; /* Centra verticalmente */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  padding: 1rem 2rem; /* Espaciado interno */
+  color: white; /* Texto blanco */
+}
+ 
+.logo { /* Estilo del logotipo */
+  font-size: 1.5rem; /* Tamaño grande */
+  font-weight: bold; /* Negrita */
+}
+ 
+.enlaces-navegacion { /* Lista de enlaces del menú */
+  list-style: none; /* Quita viñetas */
+  display: flex; /* En fila */
+  gap: 1.5rem; /* Espaciado entre enlaces */
+}
+ 
+.enlaces-navegacion a { /* Estilo de los enlaces */
+  color: white; /* Texto blanco */
+  text-decoration: none; /* Sin subrayado */
+  font-weight: 500; /* Peso medio */
+}
+ 
+.boton { /* Estilo general de botones */
+  background-color: white; /* Fondo blanco */
+  color: #ff69b4; /* Texto rosado */
+  padding: 0.5rem 1rem; /* Espaciado interno */
+  border-radius: 20px; /* Bordes redondeados */
+  text-decoration: none; /* Sin subrayado */
+  font-weight: bold; /* Negrita */
+}
+ 
+.boton.hacer-pedido { /* Botón especial para hacer pedido */
+  background-color: #ff1493; /* Fondo rosado intenso */
+  color: white; /* Texto blanco */
+}
+ 
+.seccion-portada { /* Contenedor de la portada principal */
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Elementos separados */
+  padding: 2rem; /* Espaciado interno */
+  flex-wrap: wrap; /* Permite que los elementos bajen si no caben */
+}
+ 
+.mensaje-promocional { /* Contenedor del texto promocional */
+  max-width: 600px; /* Limita ancho máximo */
+}
+ 
+.mensaje-promocional h1 { /* Título principal */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Rosado intenso */
+}
+ 
+.mensaje-promocional h2 { /* Subtítulo */
+  font-size: 1.5rem; /* Tamaño medio */
+  margin-top: 0.5rem; /* Espaciado superior */
+}
+ 
+.mensaje-promocional p { /* Párrafos */
+  margin-top: 1rem; /* Espaciado superior */
+  line-height: 1.6; /* Altura de línea para mejor lectura */
+}
+
+ 
+.botones-portada { /* Contenedor de los botones en la portada */
+  margin-top: 1.5rem; /* Espaciado superior */
+  display: flex; /* Flexbox para organizar los botones en fila */
+  gap: 1rem; /* Espaciado entre botones */
+}
+ 
+.datos-experiencia { /* Contenedor de datos de experiencia */
+  margin-top: 2rem; /* Espaciado superior */
+  display: flex; /* Flexbox */
+  flex-direction: column; /* Organiza los elementos en columna */
+  gap: 0.5rem; /* Espaciado entre elementos */
+  font-weight: bold; /* Texto en negrita */
+}
+ 
+.imagen-pastel { /* Contenedor de la imagen del pastel */
+  position: relative; /* Permite posicionar elementos internos de forma absoluta */
+  text-align: center; /* Centra el contenido horizontalmente */
+}
+ 
+.imagen-pastel img { /* Imagen del pastel */
+  max-width: 300px; /* Limita el ancho máximo */
+  border-radius: 10px; /* Bordes redondeados */
+}
+ 
+.sello-calidad { /* Etiqueta de calidad sobre la imagen */
+  position: absolute; /* Posiciona el elemento sobre la imagen */
+  top: -10px; /* Ajusta la posición vertical hacia arriba */
+  left: 10px; /* Ajusta la posición horizontal hacia la izquierda */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+  padding: 0.3rem 0.8rem; /* Espaciado interno */
+  border-radius: 20px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+}
+ 
+.barra-clientes { /* Barra que muestra información de clientes */
+  margin-top: 1rem; /* Espaciado superior */
+  background-color: #ff1493; /* Fondo rosado intenso */
+  color: white; /* Texto blanco */
+  padding: 0.5rem; /* Espaciado interno */
+  border-radius: 20px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+}
+
+.seccion-productos { /* Contenedor principal de la sección de productos */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff; /* Fondo blanco */
+  text-align: center; /* Centra el contenido */
+}
+ 
+.titulo-productos { /* Título de la sección de productos */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.descripcion-productos { /* Texto descriptivo de la sección de productos */
+  font-size: 1rem; /* Tamaño normal */
+  margin-bottom: 1.5rem; /* Espaciado inferior */
+}
+ 
+.filtros-productos { /* Contenedor de los filtros de productos */
+  display: flex; /* Flexbox para organizar filtros */
+  justify-content: center; /* Centrado horizontal */
+  flex-wrap: wrap; /* Permite que los filtros bajen a otra línea */
+  gap: 1rem; /* Espaciado entre filtros */
+  margin-bottom: 2rem; /* Espaciado inferior */
+}
+ 
+.boton-filtro { /* Botones de filtro */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  border: none; /* Sin borde */
+  padding: 0.5rem 1rem; /* Espaciado interno */
+  border-radius: 20px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  cursor: pointer; /* Cursor tipo mano */
+}
+ 
+.boton-filtro.activo { /* Botón de filtro activo */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+}
+ 
+.lista-productos { /* Contenedor de la lista de productos */
+  display: flex; /* Flexbox */
+  justify-content: center; /* Centrado horizontal */
+  flex-wrap: wrap; /* Permite varias filas */
+  gap: 2rem; /* Espaciado entre tarjetas */
+}
+ 
+.tarjeta-producto { /* Tarjeta individual de producto */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 1rem; /* Espaciado interno */
+  width: 250px; /* Ancho fijo */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Sombra ligera */
+}
+ 
+.tarjeta-producto h3 { /* Título dentro de la tarjeta de producto */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.precio-producto { /* Estilo para el precio del producto */
+  display: block; /* Se muestra como bloque */
+  margin: 1rem 0; /* Espaciado vertical */
+  font-weight: bold; /* Texto en negrita */
+  color: #333; /* Color gris oscuro */
+}
+
+.seccion-productos-destacados { /* Contenedor de productos destacados */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff; /* Fondo blanco */
+  text-align: center; /* Centrado */
+}
+ 
+.categoria-producto { /* Texto de categoría del producto */
+  font-style: italic; /* Texto en cursiva */
+  color: #777; /* Color gris medio */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+
+.lista-productos { /* Contenedor de lista de productos (versión mejorada) */
+  display: flex; /* Flexbox */
+  flex-wrap: wrap; /* Permite varias filas */
+  gap: 2rem; /* Espaciado entre tarjetas */
+  justify-content: center; /* Centrado horizontal */
+  padding: 2rem 1rem; /* Espaciado interno */
+}
+
+.tarjeta-producto { /* Tarjeta de producto (versión mejorada) */
+  background-color: #fff; /* Fondo blanco */
+  border-radius: 15px; /* Bordes redondeados */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* Sombra más definida */
+  width: 280px; /* Ancho fijo */
+  padding: 1rem; /* Espaciado interno */
+  text-align: center; /* Centrado */
+  transition: transform 0.3s ease; /* Animación suave al hacer hover */
+}
+
+.tarjeta-producto:hover { /* Estado hover de la tarjeta */
+  transform: scale(1.03); /* Agranda ligeramente la tarjeta */
+}
+
+.imagen-producto { /* Imagen dentro de la tarjeta de producto */
+  width: 100%; /* Ocupa todo el ancho */
+  height: 200px; /* Altura fija */
+  object-fit: cover; /* Ajusta la imagen sin deformarla */
+  border-radius: 10px; /* Bordes redondeados */
+  margin-bottom: 1rem; /* Espaciado inferior */
+}
+
+.titulo-productos { /* Título de productos (versión mejorada) */
+  text-align: center; /* Centrado */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-top: 2rem; /* Espaciado superior */
+}
+
+.descripcion-productos { /* Descripción de productos (versión mejorada) */
+  text-align: center; /* Centrado */
+  font-size: 1.1rem; /* Tamaño ligeramente mayor */
+  margin-bottom: 2rem; /* Espaciado inferior */
+  color: #555; /* Color gris medio */
+}
+
+.precio-producto { /* Precio de producto (versión mejorada) */
+  display: block; /* Se muestra como bloque */
+  margin: 1rem 0; /* Espaciado vertical */
+  font-weight: bold; /* Texto en negrita */
+  color: #ff1493; /* Color rosado intenso */
+}
+
+.boton { /* Estilo general de botones */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+  border: none; /* Sin borde */
+  padding: 0.6rem 1.2rem; /* Espaciado interno */
+  border-radius: 25px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  cursor: pointer; /* Cursor tipo mano */
+  transition: background-color 0.3s ease; /* Animación hover */
+}
+
+.boton:hover { /* Estado hover de botones */
+  background-color: #ff1493; /* Fondo rosado intenso */
+}
+
+.seccion-presupuesto { /* Contenedor de la sección de presupuesto */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  text-align: center; /* Centrado */
+  margin-top: 2rem; /* Espaciado superior */
+  border-radius: 10px; /* Bordes redondeados */
+}
+ 
+.seccion-presupuesto h2 { /* Título de la sección presupuesto */
+  font-size: 1.8rem; /* Tamaño grande */
   margin-bottom: 1.5rem;
 }
  
-.botones-pedido {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  flex-wrap: wrap;
+.boton.presupuesto { /* Botón específico para solicitar presupuesto */
+  background-color: #ff1493; /* Fondo rosado intenso */
+  color: white; /* Texto blanco */
+  padding: 0.7rem 1.5rem; /* Espaciado interno: arriba/abajo 0.7rem, izquierda/derecha 1.5rem */
+  border-radius: 25px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  font-size: 1rem; /* Tamaño normal de fuente */
+  border: none; /* Sin borde */
+  cursor: pointer; /* Cursor tipo mano al pasar por encima */
+}
+
+.seccion-nosotros { /* Contenedor de la sección "Nosotros" */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  text-align: center; /* Centra el contenido */
 }
  
-.boton.llamada {
-  background-color: #ff69b4;
-  color: white;
+.titulo-nosotros { /* Título principal de la sección "Nosotros" */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
 }
  
-.boton.whatsapp {
-  background-color: #25d366;
-  color: white;
+.subtitulo-nosotros { /* Subtítulo de la sección "Nosotros" */
+  font-size: 1.5rem; /* Tamaño medio */
+  color: #ff69b4; /* Color rosado fuerte */
+  margin-bottom: 1rem; /* Espaciado inferior */
 }
  
-.pie-pagina {
-  background-color: #fff0f5;
-  padding: 2rem;
-  text-align: center;
-  margin-top: 2rem;
+.texto-historia { /* Texto descriptivo de la historia del negocio */
+  font-size: 1rem; /* Tamaño normal */
+  max-width: 700px; /* Limita el ancho máximo */
+  margin: 0 auto 2rem auto; /* Centra el texto y agrega margen inferior */
+  line-height: 1.6; /* Altura de línea para mejor legibilidad */
 }
  
-.info-negocio h3 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
+.valores-nosotros { /* Contenedor de los valores en la sección "Nosotros" */
+  display: flex; /* Flexbox para organizar elementos */
+  flex-wrap: wrap; /* Permite que los elementos bajen a otra línea */
+  justify-content: center; /* Centra horizontalmente */
+  gap: 2rem; /* Espaciado entre elementos */
 }
  
-.info-negocio p {
-  margin: 0.3rem 0;
-  font-size: 0.95rem;
-  color: #333;
+.valor { /* Tarjeta individual de un valor */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 1rem; /* Espaciado interno */
+  width: 250px; /* Ancho fijo */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra ligera */
 }
  
-.copyright {
-  margin-top: 1rem;
-  font-size: 0.85rem;
-  color: #777;
-}
-body {
-  margin: 0;
-  font-family: 'Segoe UI', sans-serif;
-  background-color: #fff0f5;
-  color: #333;
+.valor h4 { /* Título dentro de la tarjeta de valor */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
 }
  
-.barra-navegacion {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #ff69b4;
-  padding: 1rem 2rem;
-  color: white;
+.valor p { /* Texto descriptivo dentro de la tarjeta de valor */
+  font-size: 0.95rem; /* Tamaño ligeramente menor */
+  color: #333; /* Color gris oscuro */
+}
+
+.seccion-valores { /* Contenedor de la sección "Valores" */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff; /* Fondo blanco */
+  text-align: center; /* Centra el contenido */
 }
  
-.logo {
-  font-size: 1.5rem;
-  font-weight: bold;
+.titulo-valores { /* Título principal de la sección "Valores" */
+  font-size: 2rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 1rem; /* Espaciado inferior */
 }
  
-.enlaces-navegacion {
-  list-style: none;
-  display: flex;
-  gap: 1.5rem;
+.lista-valores { /* Contenedor de la lista de valores */
+  display: flex; /* Flexbox */
+  flex-wrap: wrap; /* Permite varias filas */
+  justify-content: center; /* Centrado horizontal */
+  gap: 2rem; /* Espaciado entre elementos */
 }
  
-.enlaces-navegacion a {
-  color: white;
-  text-decoration: none;
-  font-weight: 500;
+.valor { /* Tarjeta individual de un valor (reutilizada) */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  border-radius: 10px; /* Bordes redondeados */
+  padding: 1rem; /* Espaciado interno */
+  width: 250px; /* Ancho fijo */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra ligera */
 }
  
-.boton {
-  background-color: white;
-  color: #ff69b4;
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
-  text-decoration: none;
-  font-weight: bold;
+.valor h4 { /* Título dentro de la tarjeta de valor */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
 }
  
-.boton.hacer-pedido {
-  background-color: #ff1493;
-  color: white;
+.valor p { /* Texto descriptivo dentro de la tarjeta de valor */
+  font-size: 0.95rem; /* Tamaño ligeramente menor */
+  color: #333; /* Color gris oscuro */
 }
  
-.seccion-portada {
-  display: flex;
-  justify-content: space-between;
-  padding: 2rem;
-  flex-wrap: wrap;
+.seccion-contacto { /* Contenedor de la sección "Contacto" */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  text-align: center; /* Centra el contenido */
+  margin-top: 2rem; /* Espaciado superior */
 }
  
-.mensaje-promocional {
-  max-width: 600px;
+.titulo-contacto { /* Título principal de la sección "Contacto" */
+  font-size: 1.8rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
 }
  
-.mensaje-promocional h1 {
-  font-size: 2rem;
-  color: #ff1493;
+.mensaje-contacto { /* Texto descriptivo de la sección "Contacto" */
+  font-size: 1rem; /* Tamaño normal */
+  margin-bottom: 1.5rem; /* Espaciado inferior */
 }
  
-.mensaje-promocional h2 {
-  font-size: 1.5rem;
-  margin-top: 0.5rem;
+.informacion-contacto p { /* Párrafos dentro de la información de contacto */
+  font-size: 1rem; /* Tamaño normal */
+  margin: 0.5rem 0; /* Espaciado vertical */
+  color: #333; /* Color gris oscuro */
+}
+
+.seccion-contacto-completa { /* Contenedor completo de la sección de contacto */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff; /* Fondo blanco */
 }
  
-.mensaje-promocional p {
-  margin-top: 1rem;
-  line-height: 1.6;
+.contenedor-contacto { /* Contenedor de los bloques de contacto */
+  display: flex; /* Flexbox */
+  flex-wrap: wrap; /* Permite varias filas */
+  gap: 2rem; /* Espaciado entre elementos */
+  justify-content: center; /* Centrado horizontal */
 }
  
-.botones-portada {
-  margin-top: 1.5rem;
-  display: flex;
-  gap: 1rem;
-}
- 
-.datos-experiencia {
-  margin-top: 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  font-weight: bold;
-}
- 
-.imagen-pastel {
-  position: relative;
-  text-align: center;
-}
- 
-.imagen-pastel img {
-  max-width: 300px;
-  border-radius: 10px;
-}
- 
-.sello-calidad {
-  position: absolute;
-  top: -10px;
-  left: 10px;
-  background-color: #ff69b4;
-  color: white;
-  padding: 0.3rem 0.8rem;
-  border-radius: 20px;
-  font-weight: bold;
-}
- 
-.barra-clientes {
-  margin-top: 1rem;
-  background-color: #ff1493;
-  color: white;
-  padding: 0.5rem;
-  border-radius: 20px;
-  font-weight: bold;
-}
-.seccion-productos {
-  padding: 2rem;
-  background-color: #fff;
-  text-align: center;
-}
- 
-.titulo-productos {
-  font-size: 2rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.descripcion-productos {
-  font-size: 1rem;
-  margin-bottom: 1.5rem;
-}
- 
-.filtros-productos {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-bottom: 2rem;
-}
- 
-.boton-filtro {
-  background-color: #ffe4f1;
-  border: none;
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
-  font-weight: bold;
-  cursor: pointer;
-}
- 
-.boton-filtro.activo {
-  background-color: #ff69b4;
-  color: white;
-}
- 
-.lista-productos {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 2rem;
-}
- 
-.tarjeta-producto {
-  background-color: #fff0f5;
-  border-radius: 10px;
-  padding: 1rem;
-  width: 250px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
-}
- 
-.tarjeta-producto h3 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.precio-producto {
-  display: block;
-  margin: 1rem 0;
-  font-weight: bold;
-  color: #333;
-}
-.seccion-productos-destacados {
-  padding: 2rem;
-  background-color: #fff;
-  text-align: center;
-}
- 
-.categoria-producto {
-  font-style: italic;
-  color: #777;
-  margin-bottom: 0.5rem;
-}
- 
-.seccion-presupuesto {
-  padding: 2rem;
-  background-color: #ffe4f1;
-  text-align: center;
-  margin-top: 2rem;
-  border-radius: 10px;
-}
- 
-.seccion-presupuesto h2 {
-  font-size: 1.8rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.seccion-presupuesto p {
-  font-size: 1rem;
-  margin-bottom: 1.5rem;
-}
- 
-.boton.presupuesto {
-  background-color: #ff1493;
-  color: white;
-  padding: 0.7rem 1.5rem;
-  border-radius: 25px;
-  font-weight: bold;
-  font-size: 1rem;
-  border: none;
-  cursor: pointer;
-}
-.seccion-nosotros {
-  padding: 2rem;
-  background-color: #fff0f5;
-  text-align: center;
-}
- 
-.titulo-nosotros {
-  font-size: 2rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.subtitulo-nosotros {
-  font-size: 1.5rem;
-  color: #ff69b4;
-  margin-bottom: 1rem;
-}
- 
-.texto-historia {
-  font-size: 1rem;
-  max-width: 700px;
-  margin: 0 auto 2rem auto;
-  line-height: 1.6;
-}
- 
-.valores-nosotros {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-}
- 
-.valor {
-  background-color: #ffe4f1;
-  border-radius: 10px;
-  padding: 1rem;
-  width: 250px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.05);
-}
- 
-.valor h4 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.valor p {
-  font-size: 0.95rem;
-  color: #333;
-}
-.seccion-valores {
-  padding: 2rem;
-  background-color: #fff;
-  text-align: center;
-}
- 
-.titulo-valores {
-  font-size: 2rem;
-  color: #ff1493;
-  margin-bottom: 1rem;
-}
- 
-.lista-valores {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 2rem;
-}
- 
-.valor {
-  background-color: #ffe4f1;
-  border-radius: 10px;
-  padding: 1rem;
-  width: 250px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.05);
-}
- 
-.valor h4 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.valor p {
-  font-size: 0.95rem;
-  color: #333;
-}
- 
-.seccion-contacto {
-  padding: 2rem;
-  background-color: #fff0f5;
-  text-align: center;
-  margin-top: 2rem;
-}
- 
-.titulo-contacto {
-  font-size: 1.8rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.mensaje-contacto {
-  font-size: 1rem;
-  margin-bottom: 1.5rem;
-}
- 
-.informacion-contacto p {
-  font-size: 1rem;
-  margin: 0.5rem 0;
-  color: #333;
-}
-.seccion-contacto-completa {
-  padding: 2rem;
-  background-color: #fff;
-}
- 
-.contenedor-contacto {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-  justify-content: center;
-}
- 
-.informacion-contacto {
-  flex: 1;
-  min-width: 280px;
-  max-width: 400px;
-  background-color: #fff0f5;
-  padding: 1.5rem;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+.informacion-contacto { /* Bloque de información de contacto */
+  flex: 1; /* Ocupa espacio flexible */
+  min-width: 280px; /* Ancho mínimo */
+  max-width: 400px; /* Ancho máximo */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  padding: 1.5rem; /* Espaciado interno */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra ligera */
 }
  
 .informacion-contacto h2,
-.informacion-contacto h3 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
+.informacion-contacto h3 { /* Títulos dentro del bloque de contacto */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
 }
  
-.informacion-contacto p {
-  margin: 0.5rem 0;
-  font-size: 1rem;
-  color: #333;
+.informacion-contacto p { /* Párrafos dentro del bloque de contacto */
+  margin: 0.5rem 0; /* Espaciado vertical */
+  font-size: 1rem; /* Tamaño normal */
+  color: #333; /* Color gris oscuro */
 }
  
-.formulario-contacto {
-  flex: 1;
-  min-width: 280px;
-  max-width: 400px;
-  background-color: #ffe4f1;
-  padding: 1.5rem;
-  border-radius: 10px;
-  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+.formulario-contacto { /* Bloque del formulario de contacto */
+  flex: 1; /* Ocupa espacio flexible */
+  min-width: 280px; /* Ancho mínimo */
+  max-width: 400px; /* Ancho máximo */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  padding: 1.5rem; /* Espaciado interno */
+  border-radius: 10px; /* Bordes redondeados */
+  box-shadow: 0 0 10px rgba(0,0,0,0.05); /* Sombra ligera */
 }
  
-.formulario-contacto h2 {
-  color: #ff1493;
-  margin-bottom: 1rem;
+.formulario-contacto h2 { /* Título dentro del formulario de contacto */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 1rem; /* Espaciado inferior */
 }
  
-.formulario-contacto form {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
+.formulario-contacto form { /* Contenedor del formulario */
+  display: flex; /* Usa flexbox */
+  flex-direction: column; /* Organiza los campos en columna */
+  gap: 1rem; /* Espaciado entre campos */
 }
+
  
 .formulario-contacto input,
-.formulario-contacto textarea {
-  padding: 0.7rem;
-  border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 1rem;
+.formulario-contacto textarea { /* Campos de entrada y área de texto del formulario de contacto */
+  padding: 0.7rem; /* Espaciado interno */
+  border: 1px solid #ccc; /* Borde gris claro */
+  border-radius: 8px; /* Bordes redondeados */
+  font-size: 1rem; /* Tamaño normal de fuente */
 }
  
-.boton.enviar-mensaje {
+.boton.enviar-mensaje { /* Botón para enviar mensaje */
+  background-color: #ff1493; /* Fondo rosado intenso */
+  color: white; /* Texto blanco */
+  padding: 0.7rem; /* Espaciado interno */
+  border: none; /* Sin borde */
+  border-radius: 25px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  cursor: pointer; /* Cursor tipo mano */
+}
+
+.seccion-pedido-rapido { /* Contenedor de la sección de pedido rápido */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #ffe4f1; /* Fondo rosado claro */
+  text-align: center; /* Centra el contenido */
+  border-radius: 10px; /* Bordes redondeados */
+  margin-top: 2rem; /* Espaciado superior */
+}
+ 
+.seccion-pedido-rapido h2 { /* Título de la sección pedido rápido */
+  font-size: 1.8rem; /* Tamaño grande */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.seccion-pedido-rapido p { /* Texto descriptivo de la sección */
+  font-size: 1rem; /* Tamaño normal */
+  margin-bottom: 1.5rem; /* Espaciado inferior */
+}
+ 
+.botones-pedido { /* Contenedor de botones de pedido */
+  display: flex; /* Flexbox */
+  justify-content: center; /* Centrado horizontal */
+  gap: 1rem; /* Espaciado entre botones */
+  flex-wrap: wrap; /* Permite varias filas si no caben */
+}
+ 
+.boton.llamada { /* Botón para llamada */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+}
+ 
+.boton.whatsapp { /* Botón para WhatsApp */
+  background-color: #25d366; /* Verde característico de WhatsApp */
+  color: white; /* Texto blanco */
+}
+ 
+.pie-pagina { /* Contenedor del pie de página */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  padding: 2rem; /* Espaciado interno */
+  text-align: center; /* Centra el contenido */
+  margin-top: 2rem; /* Espaciado superior */
+}
+ 
+.info-negocio h3 { /* Título dentro de la información del negocio */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 0.5rem; /* Espaciado inferior */
+}
+ 
+.info-negocio p { /* Párrafos dentro de la información del negocio */
+  margin: 0.3rem 0; /* Espaciado vertical */
+  font-size: 0.95rem; /* Tamaño de fuente ligeramente menor */
+  color: #333; /* Color gris oscuro */
+}
+ 
+.copyright { /* Texto de derechos de autor */
+  margin-top: 1rem; /* Espaciado superior */
+  font-size: 0.85rem; /* Tamaño pequeño */
+  color: #777; /* Color gris medio */
+}
+
+.seccion-formulario { /* Contenedor de la sección de formulario de presupuesto */
+  max-width: 600px; /* Ancho máximo */
+  margin: 3rem auto; /* Centrado horizontal con margen superior/inferior */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  border-radius: 15px; /* Bordes redondeados */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra ligera */
+  font-family: 'Segoe UI', sans-serif; /* Fuente principal */
+}
+
+.seccion-formulario h2 { /* Título dentro del formulario */
+  text-align: center; /* Centrado */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 1rem; /* Espaciado inferior */
+}
+
+.seccion-formulario p { /* Texto descriptivo dentro del formulario */
+  text-align: center; /* Centrado */
+  margin-bottom: 2rem; /* Espaciado inferior */
+  color: #555; /* Color gris medio */
+}
+
+.formulario-presupuesto label { /* Etiquetas de los campos del formulario de presupuesto */
+  display: block; /* Se muestran como bloque */
+  margin-top: 1rem; /* Espaciado superior */
+  font-weight: bold; /* Texto en negrita */
+  color: #333; /* Color gris oscuro */
+}
+
+.formulario-presupuesto input,
+.formulario-presupuesto select,
+.formulario-presupuesto textarea { /* Campos del formulario de presupuesto */
+  width: 100%; /* Ocupan todo el ancho disponible */
+  padding: 0.7rem; /* Espaciado interno */
+  margin-top: 0.5rem; /* Espaciado superior */
+  border: 1px solid #ccc; /* Borde gris claro */
+  border-radius: 8px; /* Bordes redondeados */
+  font-size: 1rem; /* Tamaño normal */
+}
+
+.botones-formulario { /* Contenedor de botones del formulario */
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Distribuye los botones a los extremos */
+  margin-top: 2rem; /* Espaciado superior */
+}
+
+.boton { /* Estilo general de botones */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+  padding: 0.7rem 1.5rem; /* Espaciado interno */
+  border: none; /* Sin borde */
+  border-radius: 25px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  cursor: pointer; /* Cursor tipo mano */
+  text-decoration: none; /* Sin subrayado */
+  text-align: center; /* Centrado */
+  transition: background-color 0.3s ease; /* Animación hover */
+}
+
+.boton:hover { /* Estado hover de botones */
+  background-color: #ff1493; /* Fondo rosado intenso */
+}
+
+.seccion-pedido { /* Contenedor de la sección de pedido */
+  max-width: 600px; /* Ancho máximo */
+  margin: 3rem auto; /* Centrado horizontal con margen superior/inferior */
+  padding: 2rem; /* Espaciado interno */
+  background-color: #fff0f5; /* Fondo rosado claro */
+  border-radius: 15px; /* Bordes redondeados */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Sombra ligera */
+  text-align: center; /* Centra el contenido */
+}
+
+.seccion-pedido h2 { /* Título de la sección pedido */
+  color: #ff1493; /* Color rosado intenso */
+  margin-bottom: 1rem; /* Espaciado inferior */
+}
+
+.seccion-pedido p { /* Texto descriptivo de la sección pedido */
+  color: #555; /* Color gris medio */
+  margin-bottom: 2rem; /* Espaciado inferior */
+}
+
+.formulario-pedido label { /* Etiquetas de los campos del formulario de pedido */
+  display: block; /* Se muestran como bloque */
+  margin-top: 1rem; /* Espaciado superior */
+  font-weight: bold; /* Texto en negrita */
+  text-align: left; /* Alineación a la izquierda */
+}
+
+.formulario-pedido input,
+.formulario-pedido select { /* Campos del formulario de pedido */
+  width: 100%; /* Ocupan todo el ancho disponible */
+  padding: 0.7rem; /* Espaciado interno */
+  margin-top: 0.5rem; /* Espaciado superior */
+  border: 1px solid #ccc; /* Borde gris claro */
+  border-radius: 8px; /* Bordes redondeados */
+  font-size: 1rem; /* Tamaño normal */
+}
+
+.botones-formulario { /* Contenedor de botones del formulario de pedido */
+  display: flex; /* Flexbox */
+  justify-content: space-between; /* Distribuye los botones a los extremos */
+  margin-top: 2rem; /* Espaciado superior */
+}
+
+.boton { /* Estilo general de botones (reutilizado) */
+  background-color: #ff69b4; /* Fondo rosado fuerte */
+  color: white; /* Texto blanco */
+  padding: 0.7rem 1.5rem; /* Espaciado interno */
+  border: none; /* Sin borde */
+  border-radius: 25px; /* Bordes redondeados */
+  font-weight: bold; /* Texto en negrita */
+  text-decoration: none; /* Sin subrayado */
+  cursor: pointer; /* Cursor tipo mano */
+  transition: background-color 0.3s ease; /* Animación hover */
+}
+
+.boton:hover { /* Estado hover de botones */
   background-color: #ff1493;
-  color: white;
-  padding: 0.7rem;
-  border: none;
-  border-radius: 25px;
-  font-weight: bold;
-  cursor: pointer;
-}
-.seccion-pedido-rapido {
-  padding: 2rem;
-  background-color: #ffe4f1;
-  text-align: center;
-  border-radius: 10px;
-  margin-top: 2rem;
-}
- 
-.seccion-pedido-rapido h2 {
-  font-size: 1.8rem;
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.seccion-pedido-rapido p {
-  font-size: 1rem;
-  margin-bottom: 1.5rem;
-}
- 
-.botones-pedido {
-  display: flex;
-  justify-content: center;
-  gap: 1rem;
-  flex-wrap: wrap;
-}
- 
-.boton.llamada {
-  background-color: #ff69b4;
-  color: white;
-}
- 
-.boton.whatsapp {
-  background-color: #25d366;
-  color: white;
-}
- 
-.pie-pagina {
-  background-color: #fff0f5;
-  padding: 2rem;
-  text-align: center;
-  margin-top: 2rem;
-}
- 
-.info-negocio h3 {
-  color: #ff1493;
-  margin-bottom: 0.5rem;
-}
- 
-.info-negocio p {
-  margin: 0.3rem 0;
-  font-size: 0.95rem;
-  color: #333;
-}
- 
-.copyright {
-  margin-top: 1rem;
-  font-size: 0.85rem;
-  color: #777;
 }

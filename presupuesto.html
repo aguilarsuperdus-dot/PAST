@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+     <header>
+    <nav class="barra-navegacion">
+      <div class="logo">Superdus10</div>
+      <ul class="enlaces-navegacion">
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="nosotros.html">Nosotros</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+    <section class="seccion-formulario">
+  <h2>Solicitud de Presupuesto</h2>
+  <p>Completa los datos y te enviaremos una propuesta personalizada para tu evento.</p>
+
+  <form class="formulario-presupuesto">
+    <label for="nombre">Nombre:</label>
+    <input type="text" id="nombre" name="nombre" required />
+
+    <label for="evento">Tipo de evento:</label>
+    <select id="evento" name="evento">
+      <option value="boda">Boda</option>
+      <option value="cumpleaños">Cumpleaños</option>
+      <option value="corporativo">Corporativo</option>
+      <option value="otro">Otro</option>
+    </select>
+
+    <label for="descripcion">Descripción del pedido:</label>
+    <textarea id="descripcion" name="descripcion" rows="4" required></textarea>
+
+    <label for="contacto">Teléfono o correo:</label>
+    <input type="text" id="contacto" name="contacto" required />
+
+    <div class="botones-formulario">
+      <button type="submit" class="boton enviar">Enviar Solicitud</button>
+      <a href="inicio.html" class="boton volver">Volver al Inicio</a>
+    </div>
+  </form>
+</section>
+
+</body>
+</html>
