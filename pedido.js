@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", () => {
       total += precioTotal;
 
       presupuestoDiv.textContent = `Presupuesto Total: Bs ${total}`;
-      alert(`✅ Se agregó ${cantidad} ${producto}(s). Precio: Bs ${precioTotal}`);
+      alert(` Se agregó ${cantidad} ${producto}(s). Precio: Bs ${precioTotal}`);
 
       formulario.reset();
       precioInput.value = "";
