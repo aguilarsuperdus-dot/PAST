@@ -1,32 +1,59 @@
-// Mensaje de confirmación oculto 
-<div id="mensaje-exito" style="display:none; color:green; font-weight:bold; margin-top:15px;">
-  El presupuesto se envió correctamente.
-</div>
-
 
 document.addEventListener("DOMContentLoaded", () => {
-  const formulario = document.querySelector(".formulario-presupuesto");
-  const mensajeExito = document.getElementById("mensaje-exito");
+  const precios = {
+    pastel: 250,
+    cupcakes: 180,
+    macarons: 150,
+    croissants: 55,
+    torta: 230,
+    surtida: 270
+  };
 
-  formulario.addEventListener("submit", (event) => {
-    event.preventDefault();
+  let total = 0;
 
-    const nombre = document.getElementById("nombre").value.trim();
-    const evento = document.getElementById("evento").value;
-    const descripcion = document.getElementById("descripcion").value.trim();
-    const contacto = document.getElementById("contacto").value.trim();
+  const productoSelect = document.getElementById("producto");
+  const cantidadInput = document.getElementById("cantidad");
+  const precioInput = document.getElementById("precio");
+  const formulario = document.querySelector(".formulario-pedido");
+  const presupuestoDiv = document.getElementById("presupuesto-total");
 
-    // Validación básica
-    if (!nombre || !descripcion || !contacto) {
-      alert("Por favor completa todos los campos obligatorios.");
-      return;
+  // Actualizar precio calculado
+  function actualizarPrecio() {
+    const producto = productoSelect.value;
+    const cantidad = parseInt(cantidadInput.value);
+
+    if (producto && !isNaN(cantidad) && cantidad > 0) {
+      const precioUnitario = precios[producto];
+      const precioTotal = precioUnitario * cantidad;
+      precioInput.value = "Bs " + precioTotal;
+    } else {
+      precioInput.value = "";
     }
+  }
 
-    // Mostrar mensaje de éxito
-    mensajeExito.style.display = "block";
+  productoSelect.addEventListener("change", actualizarPrecio);
+  cantidadInput.addEventListener("input", actualizarPrecio);
 
-    // Limpiar formulario
-    formulario.reset();
+  // Al enviar el formulario, sumar al total
+  formulario.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    const producto = productoSelect.value;
+    const cantidad = parseInt(cantidadInput.value);
+
+    if (producto && !isNaN(cantidad) && cantidad > 0) {
+      const precioUnitario = precios[producto];
+      const precioTotal = precioUnitario * cantidad;
+      total += precioTotal;
+
+      presupuestoDiv.textContent = `Presupuesto Total: Bs ${total}`;
+      alert(`✅ Se agregó ${cantidad} ${producto}(s). Precio: Bs ${precioTotal}`);
+
+      formulario.reset();
+      precioInput.value = "";
+    } else {
+      alert("Por favor selecciona un producto y cantidad válida.");
+    }
   });
 });
 
