@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", () => {
   const precios = {
     pastel: 250,
@@ -16,6 +15,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const precioInput = document.getElementById("precio");
   const formulario = document.querySelector(".formulario-pedido");
   const presupuestoDiv = document.getElementById("presupuesto-total");
+  const btnEnviarFinal = document.getElementById("btnEnviarFinal");
+  const mensajeConfirmacion = document.getElementById("mensaje-confirmacion");
 
   // Actualizar precio calculado
   function actualizarPrecio() {
@@ -47,7 +48,7 @@ document.addEventListener("DOMContentLoaded", () => {
       total += precioTotal;
 
       presupuestoDiv.textContent = `Presupuesto Total: Bs ${total}`;
-      alert(` Se agregó ${cantidad} ${producto}(s). Precio: Bs ${precioTotal}`);
+      alert(`Se agregó ${cantidad} ${producto}(s). Precio: Bs ${precioTotal}`);
 
       formulario.reset();
       precioInput.value = "";
@@ -55,5 +56,25 @@ document.addEventListener("DOMContentLoaded", () => {
       alert("Por favor selecciona un producto y cantidad válida.");
     }
   });
-});
 
+  // Botón de envío final
+  btnEnviarFinal.addEventListener("click", () => {
+    if (total > 0) {
+      mensajeConfirmacion.textContent = " Pedido enviado correctamente";
+      presupuestoDiv.textContent = "Presupuesto Total: Bs 0";
+      formulario.reset();
+      precioInput.value = "";
+      total = 0;
+
+      // Ocultar mensaje después de 4 segundos
+      setTimeout(() => {
+        mensajeConfirmacion.textContent = "";
+      }, 4000);
+    } else {
+      mensajeConfirmacion.textContent = " No has agregado ningún producto al pedido.";
+      setTimeout(() => {
+        mensajeConfirmacion.textContent = "";
+      }, 4000);
+    }
+  });
+});
